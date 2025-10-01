@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Gênio Quiz - Imigração Polonesa no Brasil</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="estilo2.css">
+</head>
+<body>
+  <!-- Tela inicial -->
+  <div id="startScreen" class="container">
+    <h1>🇵🇱 Gênio Quiz - Imigração Polonesa no Brasil</h1>
+    <p>Teste seus conhecimentos sobre a história da imigração polonesa em nosso país.</p>
+    <button onclick="iniciarQuiz()">▶️ Iniciar Quiz</button>
+  </div>
+
+  <!-- Tela do quiz -->
+  <div id="quizScreen" class="container hidden">
+    <div id="progressBar"><span id="progress"></span></div>
+    <div id="quiz"></div>
+    <p id="result"></p>
+    <button id="nextBtn" class="hidden">Próxima Pergunta ➡️</button>
+    <button id="scoreBtn">📊 Ver Pontuação</button>
+    <button id="restartBtn" class="hidden">🔄 Reiniciar Quiz</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
